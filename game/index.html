@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing Vale — dawn courier flight</title>
+<link rel="stylesheet" href="styles/cockpit.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Emberwing Vale flight game canvas"></canvas>
+  <section id="briefing" class="panel">
+    <p class="eyebrow">EMBERWING VALE COURIER CO.</p>
+    <h1>Fly the dawn post<br>through the vale.</h1>
+    <p class="lede">Take off from Larkspur Field, thread every glowing courier ring over the river and pine ridges, mind your fuel and airframe, then bring the little Emberwing home to the runway.</p>
+    <div class="sorties" role="group" aria-label="Choose a sortie">
+      <button data-sortie="0" class="sortie chosen"><strong>1 · Dawn Rings</strong><span>7 rings · gentle wind · learn the vale</span></button>
+      <button data-sortie="1" class="sortie"><strong>2 · Canyon Post</strong><span>9 low rings · gusty crosswind</span></button>
+      <button data-sortie="2" class="sortie"><strong>3 · Dusk Rescue</strong><span>11 rings · short fuel · runway lights</span></button>
+    </div>
+    <button id="launch">Start engine &amp; take off</button>
+    <p class="keys">Mouse steers · <b>Shift/Ctrl</b> throttle · <b>Arrows / A D</b> pitch &amp; roll · <b>F</b> flaps · <b>B</b> brake · <b>C</b> camera · <b>P</b> pause · <b>M</b> mute</p>
+  </section>
+  <section id="debrief" class="panel hidden">
+    <p class="eyebrow" id="debrief-eyebrow">SORTIE COMPLETE</p>
+    <h2 id="debrief-title">Parcel delivered</h2>
+    <p id="debrief-body"></p>
+    <div id="debrief-stats"></div>
+    <button id="again">Fly again</button>
+    <button id="tomenu" class="ghost">Back to briefing</button>
+  </section>
+  <div id="paused" class="hidden">PAUSED — press P to resume</div>
+</main>
+<script type="module" src="src/game-app.js"></script>
+</body>
+</html>
